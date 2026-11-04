@@ -45,15 +45,14 @@ function PreferenceToggle({
 export default function SettingsContent() {
   return (
     <div className="space-y-5">
-      <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6">
+      <section className="rounded-2xl border border-white/10 bg-white/3 p-5 sm:p-6">
         <div className="flex items-start gap-4">
           <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-violet-400/10 text-violet-200">
             <svg
               aria-hidden="true"
               viewBox="0 0 20 20"
               fill="none"
-              className="size-5"
-            >
+              className="size-5">
               <path
                 d="M10 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM4.5 16a5.5 5.5 0 0 1 11 0"
                 stroke="currentColor"
@@ -74,7 +73,7 @@ export default function SettingsContent() {
         </div>
       </section>
 
-      <section className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 sm:px-6">
+      <section className="rounded-2xl border border-white/10 bg-white/3 px-5 sm:px-6">
         <div className="border-b border-white/10 py-4">
           <h3 className="text-sm font-semibold text-white">
             Email preferences

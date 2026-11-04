@@ -6,21 +6,33 @@ const plans = [
     description: "A lovely place to start sharing.",
     price: "$0",
     featured: false,
-    features: ["Up to 50 photos", "Community gallery", "Standard image quality"],
+    features: [
+      "Up to 50 photos",
+      "Community gallery",
+      "Standard image quality",
+    ],
   },
   {
     name: "Plus",
     description: "For the moments you want to keep.",
     price: "$8",
     featured: true,
-    features: ["Unlimited photos", "Full-resolution uploads", "Private collections"],
+    features: [
+      "Unlimited photos",
+      "Full-resolution uploads",
+      "Private collections",
+    ],
   },
   {
     name: "Studio",
     description: "More room for your creative work.",
     price: "$18",
     featured: false,
-    features: ["Everything in Plus", "Portfolio page", "Advanced sharing tools"],
+    features: [
+      "Everything in Plus",
+      "Portfolio page",
+      "Advanced sharing tools",
+    ],
   },
 ];
 
@@ -43,10 +55,9 @@ export default function PricingContent() {
             key={plan.name}
             className={`relative flex flex-col rounded-2xl border p-5 ${
               plan.featured
-                ? "border-violet-400/50 bg-violet-400/[0.08] shadow-lg shadow-violet-950/20"
-                : "border-white/10 bg-white/[0.03]"
-            }`}
-          >
+                ? "border-violet-400/50 bg-violet-400/8 shadow-lg shadow-violet-950/20"
+                : "border-white/10 bg-white/3"
+            }`}>
             {plan.featured && (
               <span className="mb-3 self-start rounded-full bg-violet-300/15 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-violet-200">
                 Most popular
@@ -67,14 +78,12 @@ export default function PricingContent() {
               {plan.features.map((feature) => (
                 <li
                   key={feature}
-                  className="flex items-start gap-2 text-xs leading-5 text-zinc-300"
-                >
+                  className="flex items-start gap-2 text-xs leading-5 text-zinc-300">
                   <svg
                     aria-hidden="true"
                     viewBox="0 0 16 16"
                     fill="none"
-                    className="mt-0.5 size-4 shrink-0 text-violet-300"
-                  >
+                    className="mt-0.5 size-4 shrink-0 text-violet-300">
                     <path
                       d="m3.5 8 3 3 6-6"
                       stroke="currentColor"
@@ -94,8 +103,7 @@ export default function PricingContent() {
                 plan.featured
                   ? "bg-violet-300 text-zinc-950 hover:bg-violet-200"
                   : "border border-white/15 bg-white/5 text-white hover:bg-white/10"
-              }`}
-            >
+              }`}>
               Get started
             </Link>
           </article>
